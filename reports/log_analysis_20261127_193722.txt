@@ -1,0 +1,17 @@
+====================================
+          LOG ANALYSIS REPORT
+====================================
+Date and Time : Fri Nov 27 19:37:22 UTC 2026
+Log File      : /home/akshat/Linux_Admin_Toolkit/sample_data/sample_log.txt
+
+Total Errors   : 3
+Total Warnings : 2
+
+Recent Error/Warning Entries:
+------------------------------------
+2026-11-27 09:10:00 WARNING Disk usage is approaching threshold
+2026-11-27 09:15:00 ERROR Backup operation failed
+2026-11-27 09:25:00 WARNING Memory usage is high
+2026-11-27 09:30:00 ERROR Unable to access requested file
+2026-11-27 09:40:00 ERROR Service connection failed
+====================================

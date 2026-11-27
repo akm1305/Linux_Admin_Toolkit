@@ -1,0 +1,21 @@
+DISK UTILIZATION ANALYSIS REPORT
+Date: Fri Nov 27 19:21:17 UTC 2026
+Directory: /home/akshat/Linux_Admin_Toolkit
+Filesystem: /dev/sdd
+Total: 1007G
+Used: 2.4G
+Free: 954G
+Usage: 1%
+Disk usage is below 80%
+
+LARGEST FILES/DIRECTORIES
+232K	/home/akshat/Linux_Admin_Toolkit
+80K	/home/akshat/Linux_Admin_Toolkit/reports
+40K	/home/akshat/Linux_Admin_Toolkit/backups
+24K	/home/akshat/Linux_Admin_Toolkit/sample_data
+20K	/home/akshat/Linux_Admin_Toolkit/restored
+16K	/home/akshat/Linux_Admin_Toolkit/sample_data/StudentFiles
+16K	/home/akshat/Linux_Admin_Toolkit/restored/StudentFiles
+12K	/home/akshat/Linux_Admin_Toolkit/maintenance_demo
+12K	/home/akshat/Linux_Admin_Toolkit/logs
+8.0K	/home/akshat/Linux_Admin_Toolkit/reports/cron_maintenance.log

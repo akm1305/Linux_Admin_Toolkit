@@ -1,0 +1,5 @@
+Student Name: Akash
+Roll Number: 101
+Course: MCA
+Semester: 1
+Department: Computer Science

@@ -1,0 +1,13 @@
+====================================
+          LOG ANALYSIS REPORT
+====================================
+Date and Time : Fri Nov 27 18:09:44 UTC 2026
+Log File      : /home/akshat/Linux_Admin_Toolkit/sample_data/empty_test.log
+
+Total Errors   : 0
+Total Warnings : 0
+
+Recent Error/Warning Entries:
+------------------------------------
+No error or warning entries found.
+====================================

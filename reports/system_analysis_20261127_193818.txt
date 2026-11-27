@@ -1,0 +1,51 @@
+==========================================
+       SYSTEM ANALYSIS REPORT
+==========================================
+Date and Time: Fri Nov 27 19:38:18 UTC 2026
+
+RUNNING PROCESSES
+    PID USER     COMMAND         %CPU %MEM
+   3675 akshat   ps               100  0.1
+    233 root     snapd            0.0  1.0
+      1 root     systemd          0.0  0.4
+     87 root     systemd-udevd    0.0  0.3
+    185 root     snapfuse         0.0  0.3
+
+PROCESS SEARCH
+Search name: bash
+Result: FOUND
+    428 akshat   bash             0.0  0.1
+    497 akshat   bash             0.0  0.1
+   3670 akshat   bash             0.0  0.1
+   3677 akshat   bash             0.0  0.0
+
+SERVICE MONITORING
+Service: cron
+Status: ACTIVE
+Active state: active
+Sub-state: running
+
+DISK UTILIZATION
+Directory: /home/akshat/Linux_Admin_Toolkit
+Filesystem: /dev/sdd
+Total: 1007G
+Used: 2.4G
+Free: 954G
+Usage: 1%
+Disk usage is below 80%
+
+LARGEST FILES/DIRECTORIES
+272K	/home/akshat/Linux_Admin_Toolkit
+88K	/home/akshat/Linux_Admin_Toolkit/reports
+44K	/home/akshat/Linux_Admin_Toolkit/backups
+24K	/home/akshat/Linux_Admin_Toolkit/sample_data
+20K	/home/akshat/Linux_Admin_Toolkit/restored_dashboard_test
+20K	/home/akshat/Linux_Admin_Toolkit/restored
+16K	/home/akshat/Linux_Admin_Toolkit/sample_data/StudentFiles
+16K	/home/akshat/Linux_Admin_Toolkit/restored_dashboard_test/StudentFiles
+16K	/home/akshat/Linux_Admin_Toolkit/restored/StudentFiles
+12K	/home/akshat/Linux_Admin_Toolkit/maintenance_demo
+
+==========================================
+       END OF SYSTEM ANALYSIS
+==========================================

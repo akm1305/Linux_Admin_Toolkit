@@ -1,0 +1,80 @@
+==========================================
+       COMPLETE SYSTEM REPORT
+==========================================
+Date and Time: Fri Nov 27 19:42:58 UTC 2026
+Hostname: Akshat
+Kernel: 6.18.58.1-microsoft-standard-WSL2
+
+========== SYSTEM UPTIME ==========
+ 19:42:58 up  3:10,  1 user,  load average: 0.00, 0.00, 0.00
+
+========== MEMORY UTILIZATION ==========
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       533Mi       2.7Gi       4.5Mi       360Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+========== DISK UTILIZATION ==========
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.8G     0  1.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.8G  4.0K  1.8G   1% /mnt/wsl
+drivers         226G  212G   14G  94% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.4G  954G   1% /
+none            1.8G   88K  1.8G   1% /mnt/wslg
+none            1.8G     0  1.8G   0% /usr/lib/wsl/lib
+rootfs          1.8G  3.4M  1.8G   1% /init
+none            1.8G  856K  1.8G   1% /run
+none            1.8G     0  1.8G   0% /run/lock
+none            1.8G     0  1.8G   0% /run/shm
+none            1.8G  100K  1.8G   1% /mnt/wslg/versions.txt
+none            1.8G  100K  1.8G   1% /mnt/wslg/doc
+C:\             226G  212G   14G  94% /mnt/c
+D:\             229G   99G  131G  43% /mnt/d
+E:\              23G  9.6G   13G  43% /mnt/e
+tmpfs           1.8G     0  1.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+snapfuse        128K  128K     0 100% /snap/bare/5
+snapfuse         75M   75M     0 100% /snap/core22/2987
+snapfuse         75M   75M     0 100% /snap/core22/3129
+snapfuse        532M  532M     0 100% /snap/gnome-42-2204/263
+snapfuse         92M   92M     0 100% /snap/gtk-common-themes/1535
+snapfuse         54M   54M     0 100% /snap/notepod/19
+snapfuse         45M   45M     0 100% /snap/snapd/28254
+snapfuse        4.5M  4.5M     0 100% /snap/tree/54
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           359M   12K  359M   1% /run/user/1000
+
+========== TOP 5 CPU PROCESSES ==========
+    PID COMMAND         %CPU %MEM
+   3783 ps               100  0.1
+   3741 wsl-pro-service  0.2  0.4
+    233 snapd            0.0  1.0
+     87 systemd-udevd    0.0  0.3
+      1 systemd          0.0  0.4
+
+========== LATEST MODULE REPORTS ==========
+2026-11-27 19:42  maintenance_20261127_194048.txt
+2026-11-27 19:40  disk_analysis_20261127_194004.txt
+2026-11-27 19:38  system_analysis_20261127_193818.txt
+2026-11-27 19:37  log_analysis_20261127_193722.txt
+2026-11-27 19:21  disk_analysis_20261127_192117.txt
+2026-11-27 19:13  maintenance_20261127_191301.txt
+2026-11-27 19:13  cron_maintenance.log
+2026-11-27 19:12  maintenance_20261127_191201.txt
+2026-11-27 19:11  maintenance_20261127_191101.txt
+2026-11-27 19:10  maintenance_20261127_191001.txt
+2026-11-27 19:09  maintenance_20261127_190901.txt
+2026-11-27 19:08  maintenance_20261127_190801.txt
+2026-11-27 19:03  maintenance_20261127_190344.txt
+2026-11-27 19:01  maintenance_20261127_190125.txt
+2026-11-27 18:57  maintenance_20261127_185649.txt
+
+========== PROJECT LOG FILES ==========
+total 8.0K
+-rw-r--r-- 1 akshat akshat 982 Nov 27 19:34 backup_restore.log
+-rw-r--r-- 1 akshat akshat 104 Nov 19 18:46 maintenance_demo_old.log
+
+==========================================
+       END OF SYSTEM REPORT
+==========================================
